@@ -1,0 +1,563 @@
+{
+  "Eternal (Zomato)": {
+    "years": {
+      "FY25": {
+        "revenue_from_operations": {
+          "value": 20243.0,
+          "unit": "₹ Cr",
+          "page": 202,
+          "label": "Revenue from operations",
+          "report": "FY26"
+        },
+        "total_expenses": {
+          "value": 20623.0,
+          "unit": "₹ Cr",
+          "page": 202,
+          "label": "Total expenses",
+          "report": "FY26"
+        },
+        "adjusted_ebitda": {
+          "value": 1079,
+          "unit": "₹ Cr",
+          "page": 5,
+          "label": "Consolidated Adjusted EBITDA",
+          "report": "FY25",
+          "checked_by": "human"
+        },
+        "profit_or_loss": {
+          "value": 527.0,
+          "unit": "₹ Cr",
+          "page": 202,
+          "label": "Profit for the year",
+          "report": "FY26"
+        },
+        "cash_and_cash_equivalents": {
+          "value": 666.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Cash and cash equivalents",
+          "report": "FY26"
+        },
+        "other_bank_balances": {
+          "value": 2948.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Bank balances other than cash and cash equivalents",
+          "report": "FY26"
+        },
+        "current_investments": {
+          "value": 2272.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "non_current_investments": {
+          "value": 10920.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "cash_from_operations": {
+          "value": 308.0,
+          "unit": "₹ Cr",
+          "page": 208,
+          "label": "Net cash generated from / (used in) operating activities",
+          "report": "FY26"
+        },
+        "monthly_users": {
+          "value": 20.6,
+          "unit": "million",
+          "page": 26,
+          "label": "Average monthly transacting customers - Food delivery",
+          "report": "FY25"
+        },
+        "order_value": {
+          "value": 61852.0,
+          "unit": "₹ Cr",
+          "page": 5,
+          "label": "NOV (B2C business)",
+          "report": "FY25"
+        },
+        "total_cash_and_investments": {
+          "value": 16806.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Cash + bank balances + investments (added up by us)",
+          "report": "FY26"
+        }
+      },
+      "FY24": {
+        "revenue_from_operations": {
+          "value": 12114.0,
+          "unit": "₹ Cr",
+          "page": 186,
+          "label": "Revenue from operations",
+          "report": "FY25"
+        },
+        "total_expenses": {
+          "value": 12670.0,
+          "unit": "₹ Cr",
+          "page": 186,
+          "label": "Total expenses",
+          "report": "FY25"
+        },
+        "adjusted_ebitda": {
+          "value": 372,
+          "unit": "₹ Cr",
+          "page": 15,
+          "label": "Consolidated Adjusted EBITDA",
+          "report": "FY25",
+          "checked_by": "human"
+        },
+        "profit_or_loss": {
+          "value": 351.0,
+          "unit": "₹ Cr",
+          "page": 186,
+          "label": "Profit / (loss) for the year",
+          "report": "FY25"
+        },
+        "cash_and_cash_equivalents": {
+          "value": 309.0,
+          "unit": "₹ Cr",
+          "page": 184,
+          "label": "Cash and cash equivalents",
+          "report": "FY25"
+        },
+        "other_bank_balances": {
+          "value": 422.0,
+          "unit": "₹ Cr",
+          "page": 184,
+          "label": "Bank balances other than cash and cash equivalents",
+          "report": "FY25"
+        },
+        "current_investments": {
+          "value": 1280.0,
+          "unit": "₹ Cr",
+          "page": 184,
+          "label": "Investments",
+          "report": "FY25"
+        },
+        "non_current_investments": {
+          "value": 10365.0,
+          "unit": "₹ Cr",
+          "page": 184,
+          "label": "Investments",
+          "report": "FY25"
+        },
+        "cash_from_operations": {
+          "value": 646.0,
+          "unit": "₹ Cr",
+          "page": 192,
+          "label": "Net cash generated from / (used in) operating activities",
+          "report": "FY25"
+        },
+        "monthly_users": {
+          "value": 18.4,
+          "unit": "million",
+          "page": 26,
+          "label": "Average monthly transacting customers - Food delivery",
+          "report": "FY25"
+        },
+        "total_cash_and_investments": {
+          "value": 12376.0,
+          "unit": "₹ Cr",
+          "page": 184,
+          "label": "Cash + bank balances + investments (added up by us)",
+          "report": "FY25"
+        }
+      },
+      "FY26": {
+        "revenue_from_operations": {
+          "value": 54364.0,
+          "unit": "₹ Cr",
+          "page": 202,
+          "label": "Revenue from operations",
+          "report": "FY26"
+        },
+        "total_expenses": {
+          "value": 55145.0,
+          "unit": "₹ Cr",
+          "page": 202,
+          "label": "Total expenses",
+          "report": "FY26"
+        },
+        "adjusted_ebitda": {
+          "value": 1189.0,
+          "unit": "₹ Cr",
+          "page": 5,
+          "label": "Consolidated Adjusted EBITDA",
+          "report": "FY26"
+        },
+        "profit_or_loss": {
+          "value": 366.0,
+          "unit": "₹ Cr",
+          "page": 202,
+          "label": "Profit for the year",
+          "report": "FY26"
+        },
+        "cash_and_cash_equivalents": {
+          "value": 996.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Cash and cash equivalents",
+          "report": "FY26"
+        },
+        "other_bank_balances": {
+          "value": 527.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Bank balances other than cash and cash equivalents",
+          "report": "FY26"
+        },
+        "current_investments": {
+          "value": 5091.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "non_current_investments": {
+          "value": 9742.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "cash_from_operations": {
+          "value": 632.0,
+          "unit": "₹ Cr",
+          "page": 208,
+          "label": "Net cash generated from / (used in) operating activities",
+          "report": "FY26"
+        },
+        "order_value": {
+          "value": 95959.0,
+          "unit": "₹ Cr",
+          "page": 5,
+          "label": "NOV (B2C business)",
+          "report": "FY26"
+        },
+        "total_cash_and_investments": {
+          "value": 16356.0,
+          "unit": "₹ Cr",
+          "page": 200,
+          "label": "Cash + bank balances + investments (added up by us)",
+          "report": "FY26"
+        },
+        "monthly_users": {
+          "value": 24.3,
+          "unit": "million",
+          "page": 18,
+          "label": "Average monthly transacting customers - Food delivery",
+          "report": "FY26",
+          "checked_by": "human"
+        }
+      }
+    },
+    "auditor": {
+      "FY25": {
+        "opinion": "Clean",
+        "page": 173
+      },
+      "FY26": {
+        "opinion": "Clean",
+        "page": 189
+      }
+    }
+  },
+  "Swiggy": {
+    "years": {
+      "FY25": {
+        "revenue_from_operations": {
+          "value": 15227.0,
+          "unit": "₹ Cr",
+          "page": 118,
+          "label": "Revenue from operations",
+          "report": "FY26"
+        },
+        "total_expenses": {
+          "value": 18725.0,
+          "unit": "₹ Cr",
+          "page": 118,
+          "label": "Total expenses",
+          "report": "FY26"
+        },
+        "adjusted_ebitda": {
+          "value": -1911.0,
+          "unit": "₹ Cr",
+          "page": 16,
+          "label": "Consolidated Adjusted EBITDA (INR Crores)",
+          "report": "FY26"
+        },
+        "profit_or_loss": {
+          "value": -3117.0,
+          "unit": "₹ Cr",
+          "page": 118,
+          "label": "Loss for the year",
+          "report": "FY26"
+        },
+        "cash_and_cash_equivalents": {
+          "value": 1231.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Cash and cash equivalents",
+          "report": "FY26"
+        },
+        "other_bank_balances": {
+          "value": 2069.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Bank balances other than cash and cash equivalents",
+          "report": "FY26"
+        },
+        "current_investments": {
+          "value": 1323.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "non_current_investments": {
+          "value": 1296.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "borrowings": {
+          "value": 28.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Borrowings",
+          "report": "FY26"
+        },
+        "cash_from_operations": {
+          "value": -2169.0,
+          "unit": "₹ Cr",
+          "page": 119,
+          "label": "Net cash used in operating activities (A)",
+          "report": "FY26"
+        },
+        "monthly_users": {
+          "value": 17.7,
+          "unit": "million",
+          "page": 16,
+          "label": "Average Monthly Transacting Users (INR million)",
+          "report": "FY26"
+        },
+        "order_value": {
+          "value": 46459.0,
+          "unit": "₹ Cr",
+          "page": 16,
+          "label": "B2C Gross Order Value (INR Crores)",
+          "report": "FY26"
+        },
+        "total_cash_and_investments": {
+          "value": 5919.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Cash + bank balances + investments (added up by us)",
+          "report": "FY26"
+        }
+      },
+      "FY24": {
+        "revenue_from_operations": {
+          "value": 11247.39,
+          "unit": "₹ Cr",
+          "page": 104,
+          "label": "Revenue from operations",
+          "report": "FY25"
+        },
+        "total_expenses": {
+          "value": 13947.384,
+          "unit": "₹ Cr",
+          "page": 104,
+          "label": "Total expenses",
+          "report": "FY25"
+        },
+        "profit_or_loss": {
+          "value": -2350.243,
+          "unit": "₹ Cr",
+          "page": 104,
+          "label": "Loss for the year",
+          "report": "FY25"
+        },
+        "cash_and_cash_equivalents": {
+          "value": 887.051,
+          "unit": "₹ Cr",
+          "page": 103,
+          "label": "Cash and cash equivalents",
+          "report": "FY25"
+        },
+        "other_bank_balances": {
+          "value": 3.8,
+          "unit": "₹ Cr",
+          "page": 103,
+          "label": "Bank balances other than cash and cash equivalents",
+          "report": "FY25"
+        },
+        "current_investments": {
+          "value": 3728.47,
+          "unit": "₹ Cr",
+          "page": 103,
+          "label": "Investments",
+          "report": "FY25"
+        },
+        "non_current_investments": {
+          "value": 1382.284,
+          "unit": "₹ Cr",
+          "page": 103,
+          "label": "Investments",
+          "report": "FY25"
+        },
+        "borrowings": {
+          "value": 211.186,
+          "unit": "₹ Cr",
+          "page": 103,
+          "label": "Borrowings",
+          "report": "FY25"
+        },
+        "cash_from_operations": {
+          "value": -1312.735,
+          "unit": "₹ Cr",
+          "page": 105,
+          "label": "Net cash used in operating activities",
+          "report": "FY25"
+        },
+        "monthly_users": {
+          "value": 14.3,
+          "unit": "million",
+          "page": 16,
+          "label": "Average Monthly Transacting Users (INR million)",
+          "report": "FY26"
+        },
+        "order_value": {
+          "value": 34969.0,
+          "unit": "₹ Cr",
+          "page": 16,
+          "label": "B2C Gross Order Value (INR Crores)",
+          "report": "FY26"
+        },
+        "adjusted_ebitda": {
+          "value": -1836.0,
+          "unit": "₹ Cr",
+          "page": 16,
+          "label": "Consolidated Adjusted EBITDA (INR Crores)",
+          "report": "FY26"
+        },
+        "total_cash_and_investments": {
+          "value": 6001.605,
+          "unit": "₹ Cr",
+          "page": 103,
+          "label": "Cash + bank balances + investments (added up by us)",
+          "report": "FY25"
+        }
+      },
+      "FY26": {
+        "revenue_from_operations": {
+          "value": 23053.0,
+          "unit": "₹ Cr",
+          "page": 118,
+          "label": "Revenue from operations",
+          "report": "FY26"
+        },
+        "total_expenses": {
+          "value": 27701.0,
+          "unit": "₹ Cr",
+          "page": 118,
+          "label": "Total expenses",
+          "report": "FY26"
+        },
+        "adjusted_ebitda": {
+          "value": -2871.0,
+          "unit": "₹ Cr",
+          "page": 16,
+          "label": "Consolidated Adjusted EBITDA (INR Crores)",
+          "report": "FY26"
+        },
+        "profit_or_loss": {
+          "value": -4154.0,
+          "unit": "₹ Cr",
+          "page": 118,
+          "label": "Loss for the year",
+          "report": "FY26"
+        },
+        "cash_and_cash_equivalents": {
+          "value": 2747.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Cash and cash equivalents",
+          "report": "FY26"
+        },
+        "other_bank_balances": {
+          "value": 1296.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Bank balances other than cash and cash equivalents",
+          "report": "FY26"
+        },
+        "current_investments": {
+          "value": 3269.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "non_current_investments": {
+          "value": 2711.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Investments",
+          "report": "FY26"
+        },
+        "borrowings": {
+          "value": 100.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Borrowings",
+          "report": "FY26"
+        },
+        "cash_from_operations": {
+          "value": -2898.0,
+          "unit": "₹ Cr",
+          "page": 119,
+          "label": "Net cash used in operating activities (A)",
+          "report": "FY26"
+        },
+        "monthly_users": {
+          "value": 23.5,
+          "unit": "million",
+          "page": 16,
+          "label": "Average Monthly Transacting Users (INR million)",
+          "report": "FY26"
+        },
+        "order_value": {
+          "value": 67734.0,
+          "unit": "₹ Cr",
+          "page": 16,
+          "label": "B2C Gross Order Value (INR Crores)",
+          "report": "FY26"
+        },
+        "total_cash_and_investments": {
+          "value": 10023.0,
+          "unit": "₹ Cr",
+          "page": 117,
+          "label": "Cash + bank balances + investments (added up by us)",
+          "report": "FY26"
+        }
+      }
+    },
+    "auditor": {
+      "FY25": {
+        "opinion": "Clean",
+        "page": 98
+      },
+      "FY26": {
+        "opinion": "Clean",
+        "page": 111
+      }
+    }
+  }
+}

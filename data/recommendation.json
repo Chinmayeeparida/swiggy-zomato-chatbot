@@ -1,0 +1,68 @@
+{
+  "checks": [
+    {
+      "question": "Is it growing?",
+      "results": {
+        "Eternal (Zomato)": {
+          "passed": true,
+          "sentence": "Orders up 55% in a year"
+        },
+        "Swiggy": {
+          "passed": true,
+          "sentence": "Sales up 51% in a year"
+        }
+      }
+    },
+    {
+      "question": "Is it making money?",
+      "results": {
+        "Eternal (Zomato)": {
+          "passed": true,
+          "sentence": "Profit of ₹366 Cr, and the business brings in cash"
+        },
+        "Swiggy": {
+          "passed": false,
+          "sentence": "Loss of ₹4,154 Cr, and the business used ₹2,898 Cr of cash"
+        }
+      }
+    },
+    {
+      "question": "Is it safe?",
+      "results": {
+        "Eternal (Zomato)": {
+          "passed": true,
+          "sentence": "₹16,356 Cr in cash and investments, no loans"
+        },
+        "Swiggy": {
+          "passed": true,
+          "sentence": "₹10,023 Cr in cash and investments, loans of only ₹100 Cr. At this year's speed of using cash, it lasts about 3.5 years"
+        }
+      }
+    },
+    {
+      "question": "Can we trust the numbers?",
+      "results": {
+        "Eternal (Zomato)": {
+          "passed": true,
+          "sentence": "Auditor gave a clean report in 2 of 2 years"
+        },
+        "Swiggy": {
+          "passed": true,
+          "sentence": "Auditor gave a clean report in 2 of 2 years"
+        }
+      }
+    }
+  ],
+  "score": {
+    "Eternal (Zomato)": 4,
+    "Swiggy": 3
+  },
+  "lean": "Based only on the annual reports, Eternal looks stronger (4 of 4 checks vs 3 of 4).",
+  "leaning_to": "Eternal (Zomato)",
+  "what_could_change": [
+    "Swiggy would need to start making a profit",
+    "Eternal would lose ground if its profit keeps falling"
+  ],
+  "based_on": "Based on 3 years of annual reports (FY24 to FY26). Share price not used.",
+  "disclaimer": "For information, not financial advice."
+}

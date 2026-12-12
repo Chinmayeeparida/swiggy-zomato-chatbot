@@ -1,0 +1,205 @@
+{
+  "based_on": "Annual reports FY25 and FY26 (3 years: FY24 to FY26)",
+  "compares": "FY26 with FY25",
+  "companies": {
+    "Eternal (Zomato)": {
+      "headline": "Growing fast and profitable, but profit fell this year.",
+      "key_numbers": [
+        {
+          "name": "Revenue",
+          "value": "₹54,364 Cr",
+          "change": "+169%",
+          "arrow": "↑",
+          "mood": "neutral",
+          "sentence": "Mostly a change in how sales are counted. Orders grew 55%",
+          "source": "Eternal Annual Report FY26, page 202",
+          "trend": {
+            "FY24": 12114.0,
+            "FY25": 20243.0,
+            "FY26": 54364.0
+          }
+        },
+        {
+          "name": "Profit",
+          "value": "₹366 Cr",
+          "change": "-31%",
+          "arrow": "↓",
+          "mood": "bad",
+          "sentence": "Makes a profit, but it fell from ₹527 Cr",
+          "source": "Eternal Annual Report FY26, page 202",
+          "trend": {
+            "FY24": 351.0,
+            "FY25": 527.0,
+            "FY26": 366.0
+          }
+        },
+        {
+          "name": "Cash and investments",
+          "value": "₹16,356 Cr",
+          "change": "-3%",
+          "arrow": "↓",
+          "mood": "neutral",
+          "sentence": "The business itself brought in ₹632 Cr of cash this year",
+          "source": "Eternal Annual Report FY26, page 200",
+          "trend": {
+            "FY24": 12376.0,
+            "FY25": 16806.0,
+            "FY26": 16356.0
+          }
+        },
+        {
+          "name": "Loans",
+          "value": "None",
+          "change": "",
+          "arrow": "",
+          "mood": "good",
+          "sentence": "No borrowings shown in the balance sheet",
+          "source": "Eternal Annual Report FY26, page 200",
+          "trend": {}
+        }
+      ],
+      "business": [
+        {
+          "name": "Order value",
+          "value": "₹95,959 Cr",
+          "change": "+55%",
+          "arrow": "↑",
+          "mood": "good",
+          "sentence": "Up 55% in a year. Counted as: NOV (B2C business)",
+          "source": "Eternal Annual Report FY26, page 5",
+          "trend": {
+            "FY25": 61852.0,
+            "FY26": 95959.0
+          }
+        },
+        {
+          "name": "Monthly users",
+          "value": "24.3 million",
+          "change": "+18%",
+          "arrow": "↑",
+          "mood": "good",
+          "sentence": "Up 18% in a year. Counted as: Average monthly transacting customers - Food delivery",
+          "source": "Eternal Annual Report FY26, page 18",
+          "trend": {
+            "FY24": 18.4,
+            "FY25": 20.6,
+            "FY26": 24.3
+          }
+        }
+      ],
+      "strengths": [
+        "Growing fast: orders up 55% in a year",
+        "Makes a profit (₹366 Cr)",
+        "The business brings in cash by itself",
+        "Almost no loans",
+        "Auditor gave a clean report in both years"
+      ],
+      "risks": [
+        "Profit fell this year"
+      ]
+    },
+    "Swiggy": {
+      "headline": "Growing fast but still losing money, and the loss got bigger.",
+      "key_numbers": [
+        {
+          "name": "Revenue",
+          "value": "₹23,053 Cr",
+          "change": "+51%",
+          "arrow": "↑",
+          "mood": "good",
+          "sentence": "Sales grew 51% in a year",
+          "source": "Swiggy Annual Report FY26, page 118",
+          "trend": {
+            "FY24": 11247.39,
+            "FY25": 15227.0,
+            "FY26": 23053.0
+          }
+        },
+        {
+          "name": "Loss",
+          "value": "₹4,154 Cr",
+          "change": "+33%",
+          "arrow": "↑",
+          "mood": "bad",
+          "sentence": "Still losing money. The loss got bigger (was ₹3,117 Cr)",
+          "source": "Swiggy Annual Report FY26, page 118",
+          "trend": {
+            "FY24": -2350.243,
+            "FY25": -3117.0,
+            "FY26": -4154.0
+          }
+        },
+        {
+          "name": "Cash and investments",
+          "value": "₹10,023 Cr",
+          "change": "+69%",
+          "arrow": "↑",
+          "mood": "bad",
+          "sentence": "The business itself used ₹2,898 Cr of cash this year",
+          "source": "Swiggy Annual Report FY26, page 117",
+          "trend": {
+            "FY24": 6001.605,
+            "FY25": 5919.0,
+            "FY26": 10023.0
+          }
+        },
+        {
+          "name": "Loans",
+          "value": "₹100 Cr",
+          "change": "",
+          "arrow": "",
+          "mood": "good",
+          "sentence": "Small: about 1% of its cash and investments",
+          "source": "Swiggy Annual Report FY26, page 117",
+          "trend": {
+            "FY24": 211.186,
+            "FY25": 28.0,
+            "FY26": 100.0
+          }
+        }
+      ],
+      "business": [
+        {
+          "name": "Order value",
+          "value": "₹67,734 Cr",
+          "change": "+46%",
+          "arrow": "↑",
+          "mood": "good",
+          "sentence": "Up 46% in a year. Counted as: B2C Gross Order Value",
+          "source": "Swiggy Annual Report FY26, page 16",
+          "trend": {
+            "FY24": 34969.0,
+            "FY25": 46459.0,
+            "FY26": 67734.0
+          }
+        },
+        {
+          "name": "Monthly users",
+          "value": "23.5 million",
+          "change": "+33%",
+          "arrow": "↑",
+          "mood": "good",
+          "sentence": "Up 33% in a year. Counted as: Average Monthly Transacting Users",
+          "source": "Swiggy Annual Report FY26, page 16",
+          "trend": {
+            "FY24": 14.3,
+            "FY25": 17.7,
+            "FY26": 23.5
+          }
+        }
+      ],
+      "strengths": [
+        "Growing fast: sales up 51% in a year",
+        "Almost no loans",
+        "Auditor gave a clean report in both years"
+      ],
+      "risks": [
+        "Still losing money (₹4,154 Cr loss)",
+        "The loss got bigger this year",
+        "Uses more cash than it brings in (₹2,898 Cr this year)",
+        "Its cash pile grew mainly from money raised from investors"
+      ]
+    }
+  },
+  "watch_outs": []
+}
