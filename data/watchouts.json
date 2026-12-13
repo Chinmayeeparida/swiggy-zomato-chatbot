@@ -1,0 +1,188 @@
+[
+  {
+    "key": "revenue_jump",
+    "company": "Eternal (Zomato)",
+    "title": "Revenue jump",
+    "facts": [
+      "Revenue grew +169%, but orders grew only +55%"
+    ],
+    "tip": "Compare orders, not revenue, to judge real growth this year",
+    "sources": [
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 202
+      },
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 5
+      }
+    ],
+    "why": [
+      "Quick commerce shifted to owning inventory, counting total item values rather than just sales commission. (Eternal (Zomato) FY26, p. 49)",
+      "Food delivery earned more money per order due to higher fees, commissions, and ad income. (Eternal (Zomato) FY26, p. 49)"
+    ]
+  },
+  {
+    "key": "adjusted_gap",
+    "company": "Eternal (Zomato)",
+    "title": "Nicer-looking number",
+    "facts": [
+      "The company's own 'Adjusted EBITDA' shows a profit of ₹1,189 Cr, but the real profit is ₹366 Cr"
+    ],
+    "tip": "Judge the business by the real profit, the one auditors check",
+    "sources": [
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 5
+      },
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 202
+      }
+    ],
+    "why": [
+      "The adjusted profit figure adds back share-based payment expenses while subtracting rent paid for leases (Eternal (Zomato) FY26, p. 5)."
+    ]
+  },
+  {
+    "key": "growing_earning_less",
+    "company": "Eternal (Zomato)",
+    "title": "Growing, but earning less",
+    "facts": [
+      "Revenue grew +169%, but profit fell 31% (₹527 Cr to ₹366 Cr)"
+    ],
+    "tip": "Bigger sales only help if they turn into profit over time",
+    "sources": [
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 202
+      }
+    ],
+    "why": [
+      "Cost of goods sold jumped 442% to INR 30,167 crore, mainly due to owning inventory in quick commerce. (Eternal (Zomato) FY26, p. 50)",
+      "Ad and promotion expenses rose 70% to INR 3,350 crore due to higher marketing costs and promotional spending. (Eternal (Zomato) FY26, p. 51)"
+    ]
+  },
+  {
+    "key": "borrowed_shine",
+    "company": "Swiggy",
+    "title": "Bigger cash pile",
+    "facts": [
+      "Cash and investments rose +69% (₹5,919 Cr to ₹10,023 Cr)",
+      "But the business itself used ₹2,898 Cr of cash in FY26"
+    ],
+    "tip": "More cash here is raised money, not money the business earned",
+    "sources": [
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 117
+      },
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 119
+      }
+    ],
+    "why": [
+      "The company raised ₹10,000 crore by issuing new shares during the year (Swiggy FY26, p. 66).",
+      "Unused funds from the share sale were put into easy-to-sell liquid investments (Swiggy FY26, p. 153)."
+    ]
+  },
+  {
+    "key": "adjusted_gap",
+    "company": "Swiggy",
+    "title": "Nicer-looking number",
+    "facts": [
+      "The company's own 'Adjusted EBITDA' shows a loss of ₹2,871 Cr, but the real loss is ₹4,154 Cr"
+    ],
+    "tip": "Judge the business by the real loss, the one auditors check",
+    "sources": [
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 16
+      },
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 118
+      }
+    ],
+    "why": []
+  },
+  {
+    "key": "growing_earning_less",
+    "company": "Swiggy",
+    "title": "Growing, but losing more",
+    "facts": [
+      "Revenue grew +51%, but the loss grew from ₹3,117 Cr to ₹4,154 Cr"
+    ],
+    "tip": "Bigger sales only help if they turn into profit over time",
+    "sources": [
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 118
+      }
+    ],
+    "why": []
+  },
+  {
+    "key": "wallet_money",
+    "company": "Both",
+    "title": "Who really has more money",
+    "facts": [
+      "Counting only 'cash': Swiggy ₹2,747 Cr vs Eternal (Zomato) ₹996 Cr",
+      "Counting cash + deposits + investments: Eternal (Zomato) ₹16,356 Cr vs Swiggy ₹10,023 Cr"
+    ],
+    "why": [
+      "Companies keep most spare money in bank deposits and investments, not as plain cash",
+      "So Eternal (Zomato) actually has more money set aside"
+    ],
+    "tip": "Always compare total cash and investments, not just cash",
+    "sources": [
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 200
+      },
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 117
+      }
+    ]
+  },
+  {
+    "key": "apples_and_oranges",
+    "company": "Both",
+    "title": "Users are counted differently",
+    "facts": [
+      "Eternal (Zomato): 24.3 million (Average monthly transacting customers - Food delivery)",
+      "Swiggy: 23.5 million (Average Monthly Transacting Users)"
+    ],
+    "why": [
+      "Each company chooses what it counts, so the two numbers are not the same thing",
+      "Comparing their sizes directly can mislead"
+    ],
+    "tip": "Compare how fast each one is growing, not which number is bigger",
+    "sources": [
+      {
+        "company": "Eternal (Zomato)",
+        "report": "FY26",
+        "page": 18
+      },
+      {
+        "company": "Swiggy",
+        "report": "FY26",
+        "page": 16
+      }
+    ]
+  }
+]

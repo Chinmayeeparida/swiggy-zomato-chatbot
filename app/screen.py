@@ -113,7 +113,7 @@ def get_prices():
 
 def ask_api(question):
     try:
-        reply = requests.post(f"{API}/ask", json={"question": question}, timeout=90)
+        reply = requests.post(f"{API}/ask", json={"question": question}, timeout=180)
     except requests.RequestException:
         return {"type": "error", "answer": "The app's brain is not reachable right now. Please try again."}
     if reply.status_code != 200:
@@ -278,8 +278,15 @@ with st.sidebar:
             st.session_state.view = name
     st.markdown("### Companies")
     chosen = [c for c in COMPANIES if st.checkbox(c, value=True)]
-    if st.session_state.view != "home" and st.button("← Back to questions", use_container_width=True):
-        st.session_state.view = "home"
+    if st.session_state.view != "home" and st.session_state.chat:
+        if st.button("← Back to chat", use_container_width=True):
+            st.session_state.view = "home"
+            st.rerun()
+    if st.session_state.view != "home" or st.session_state.chat:
+        if st.button("🏠 Home (start fresh)", use_container_width=True):
+            st.session_state.view = "home"
+            st.session_state.chat = []
+            st.rerun()
 
 if not chosen:
     st.warning("Pick at least one company on the left.")
